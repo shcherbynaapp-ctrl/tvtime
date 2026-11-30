@@ -1,0 +1,50 @@
+name: Телепрограма
+
+on:
+  schedule:
+    - cron: "15 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epg
+  cancel-in-progress: false
+
+jobs:
+  grab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Завантажити iptv-org/epg
+        run: |
+          git clone --depth 1 -b master https://github.com/iptv-org/epg.git /tmp/epg
+          cd /tmp/epg && npm install --no-audit --no-fund
+
+      - name: Вибрати українські канали
+        run: python3 tools/select_channels.py /tmp/epg/sites /tmp/epg/ua.channels.xml | tee select.txt
+
+      - name: Зібрати програму
+        working-directory: /tmp/epg
+        run: |
+          npm run grab --- --channels=ua.channels.xml --output=guide.xml --days=2 --maxConnections=5 --timeout=20000 --gzip > /tmp/grab.log 2>&1 || true
+          tail -100 /tmp/grab.log
+          ls -la guide.xml*
+
+      - name: Опублікувати
+        run: |
+          cp /tmp/epg/guide.xml.gz guide.xml.gz
+          python3 tools/stats.py guide.xml.gz > stats.txt
+          head -3 stats.txt
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add guide.xml.gz stats.txt select.txt
+          git commit -m "EPG $(date -u +%Y-%m-%d)" || exit 0
+          git push
