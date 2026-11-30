@@ -1,0 +1,29 @@
+name: Огляд джерел трансляцій
+
+on:
+  push:
+    branches: ["claude/project-thread-06vmrj"]
+    paths:
+      - "tools/survey/**"
+      - ".github/workflows/survey.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  survey:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q yt-dlp
+      - run: python3 tools/survey/survey.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: survey-out
+          path: survey-out/
