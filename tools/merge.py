@@ -40,6 +40,20 @@ for cid, by_file in progs.items():
     f = max(good, key=lambda f: (share(good[f], cyr_uk) > 0.3, len(good[f])))
     picked[cid] = good[f]
 
+# Канали, які в плейлистах мають інший id, ніж у сайтів програми.
+ALIASES = {"1Plus1Marafon.ua@SD": "1Plus1.ua@SD"}
+import copy
+for alias, src in ALIASES.items():
+    if src in picked and alias not in picked:
+        picked[alias] = []
+        for p in picked[src]:
+            q = copy.deepcopy(p)
+            q.set("channel", alias)
+            picked[alias].append(q)
+        ch = copy.deepcopy(channels[src])
+        ch.set("id", alias)
+        channels[alias] = ch
+
 tv = ET.Element("tv", {"generator-info-name": "efir-tvtime"})
 for cid, ch in channels.items():
     if cid in picked:
