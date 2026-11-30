@@ -1,11 +1,34 @@
-channels: 87, entries: 97
-  epg.iptvx.one: 75
-  m.tv.sms.cz: 6
+channels: 141, entries: 207, matched by name: 427
+  epg.iptvx.one: 109
+  epgshare01.online: 11
+  tv.mail.ru: 9
+  teliatv.ee: 8
+  tv.blue.ch: 6
+  airtelxstream.in: 6
+  dishtv.in: 6
+  m.tv.sms.cz: 5
+  teleboy.ch: 4
   meo.pt: 4
-  tv.blue.ch: 3
+  directv.com: 4
+  entertainment.ie: 3
+  ontvtonight.com: 3
+  sat.tv: 3
+  streamingtvguides.com: 2
+  dstv.com: 2
   dens.tv: 2
   horizon.tv: 2
   cgates.lt: 2
-  teleboy.ch: 1
+  clickthecity.com: 2
+  tvpassport.com: 2
+  neo.io: 1
+  movistarplus.es: 1
+  foxtel.com.au: 1
+  tvtv.us: 1
   programtv.onet.pl: 1
-  teliatv.ee: 1
+  maxtvgo.mk: 1
+  i.mjh.nz: 1
+  mncvision.id: 1
+  content.astro.com.my: 1
+  tv24.co.uk: 1
+  magticom.ge: 1
+  tvprofil.com: 1
