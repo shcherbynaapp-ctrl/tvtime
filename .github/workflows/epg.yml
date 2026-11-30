@@ -15,7 +15,7 @@ concurrency:
 jobs:
   grab:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
 
@@ -29,18 +29,22 @@ jobs:
           cd /tmp/epg && npm install --no-audit --no-fund
 
       - name: Вибрати українські канали
-        run: python3 tools/select_channels.py /tmp/epg/sites /tmp/epg/ua.channels.xml | tee select.txt
+        run: |
+          curl -sSL -o /tmp/channels.json https://iptv-org.github.io/api/channels.json || true
+          python3 tools/select_channels.py /tmp/epg/sites /tmp/epg/ua.channels.xml /tmp/channels.json | tee select.txt
 
       - name: Зібрати програму
         working-directory: /tmp/epg
         run: |
-          npm run grab --- --channels=ua.channels.xml --output=guide.xml --days=2 --maxConnections=5 --timeout=20000 --gzip > /tmp/grab.log 2>&1 || true
-          tail -100 /tmp/grab.log
-          ls -la guide.xml*
+          # Окремий файл для кожного сайту, потім об'єднуємо, обираючи найкраще джерело для каналу.
+          mkdir -p guides
+          npm run grab --- --channels=ua.channels.xml --output="guides/{site}.xml" --days=2 --maxConnections=8 --timeout=20000 > /tmp/grab.log 2>&1 || true
+          tail -60 /tmp/grab.log
+          ls -la guides
 
       - name: Опублікувати
         run: |
-          cp /tmp/epg/guide.xml.gz guide.xml.gz
+          python3 tools/merge.py guide.xml.gz /tmp/epg/guides/*.xml
           python3 tools/stats.py guide.xml.gz > stats.txt
           head -3 stats.txt
           git config user.name "github-actions"
