@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   survey:
@@ -27,3 +27,11 @@ jobs:
         with:
           name: survey-out
           path: survey-out/
+      - name: Зберегти результати в гілку
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add -f survey-out/
+          git commit -m "Результати огляду джерел" || exit 0
+          git push origin "HEAD:${GITHUB_REF_NAME}"
