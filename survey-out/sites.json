@@ -1,0 +1,289 @@
+{
+ "sites": [
+  {
+   "url": "https://mtrk.uz/uz/live",
+   "http": 200,
+   "final": "https://mtrk.uz/uz/live",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://mtrk.uz/ru/live",
+   "http": 200,
+   "final": "https://mtrk.uz/ru/live",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://mtrk.uz",
+   "http": 200,
+   "final": "https://mtrk.uz",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://uzreport.news/live",
+   "http": 200,
+   "final": "https://uzreport.news/live",
+   "m3u8": [
+    "https://vspnmy3kvpzu7q.data.mediastore.eu-central-1.amazonaws.com/live.m3u8"
+   ],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://uzreport.news",
+   "http": 200,
+   "final": "https://uzreport.news",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://sevimli.tv",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://sevimlitv.uz",
+   "http": 200,
+   "final": "https://sevimlitv.uz",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://zortv.uz",
+   "http": 200,
+   "final": "https://zortv.uz",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": [
+    "youtube.com/channel/UCisKdSbTsPt16yGuN4iNgrA"
+   ]
+  },
+  {
+   "url": "https://www.zortv.uz",
+   "http": 200,
+   "final": "https://www.zortv.uz",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": [
+    "youtube.com/channel/UCisKdSbTsPt16yGuN4iNgrA"
+   ]
+  },
+  {
+   "url": "https://milliytv.uz",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://my5.tv",
+   "http": 200,
+   "final": "https://www.channel5.com/geo-restriction.html",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://www.my5.tv",
+   "http": 200,
+   "final": "https://www.channel5.com/geo-restriction.html",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://biztv.uz",
+   "http": 200,
+   "final": "https://biztv.uz",
+   "m3u8": [],
+   "iframes": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-PSMT98T"
+   ],
+   "youtube": []
+  },
+  {
+   "url": "https://tv.uz",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-"
+  },
+  {
+   "url": "https://itv.uz",
+   "http": 200,
+   "final": "https://itv.uz",
+   "m3u8": [],
+   "iframes": [
+    "https://www.googletagmanager.com/ns.html?id=GTM-5GZM95Q"
+   ],
+   "youtube": []
+  },
+  {
+   "url": "https://cinerama.uz",
+   "http": 200,
+   "final": "https://tv.cinerama.uz/",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://allplay.uz",
+   "http": 200,
+   "final": "https://sso.passport.yandex.uz/push?retpath=https%3A%2F%2Fallplay.uz%2F&uuid=10354864-089b-44bc-8dfd-20442bcc43d9",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://sporttv.uz",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
+  },
+  {
+   "url": "https://futboltv.uz",
+   "http": 200,
+   "final": "https://futboltv.uz",
+   "m3u8": [
+    "https://stream3.cinerama.uz/1010/video.m3u8"
+   ],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://yoshlar.uz",
+   "http": 200,
+   "final": "https://yoshlar.uz",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://kun.uz",
+   "http": 200,
+   "final": "https://kun.uz",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://dunyo.uz",
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "url": "https://navo.uz",
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "url": "https://bolajon.uz",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi"
+  },
+  {
+   "url": "https://toshkent.tv",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://ozbekiston.uz",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://mahalla.tv",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://aqlvoy.uz",
+   "http": 200,
+   "final": "https://aqlvoy.uz/index.php/ru/",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  },
+  {
+   "url": "https://uzbekistan24.uz",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://uz24.uz",
+   "http": 200,
+   "final": "https://uz24.uz",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": [
+    "youtube.com/channel/UCX0RHYhfnjGXSI2qkEr7Wgw"
+   ]
+  },
+  {
+   "url": "https://www.uzbekistan24.uz",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://setanta.uz",
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "url": "https://lux.tv",
+   "http": 200,
+   "final": "https://lux.tv",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": [
+    "youtu.be/-zXmZzNnh5M",
+    "youtu.be/1HHWH7tAqpU",
+    "youtu.be/2O8ox8rcl1U",
+    "youtu.be/2YnUFOg5W6s",
+    "youtu.be/2aI3mXHiCNo",
+    "youtu.be/4UV4GKXzAS4",
+    "youtu.be/543SVpib9U8",
+    "youtu.be/7eXH2Ntnyxo",
+    "youtu.be/7gUsHDcO7OA",
+    "youtu.be/8TZTG-Ygw1A",
+    "youtu.be/DaKC6WRx0a8",
+    "youtu.be/FbniBLWSIJc",
+    "youtu.be/I28siLmLrdY",
+    "youtu.be/ImsNEShH9A4",
+    "youtu.be/L4WwcCZoBxQ",
+    "youtu.be/OORzxYTu8Rw",
+    "youtu.be/QIBL9enBXL8",
+    "youtu.be/Qelq-0_OUGs",
+    "youtu.be/S3Wq_GAFNdc",
+    "youtu.be/UaA6wG4sU0U"
+   ]
+  },
+  {
+   "url": "https://ltv.uz",
+   "error": "URLError: <urlopen error [Errno -3] Temporary failure in name resolution>"
+  },
+  {
+   "url": "https://renessans.tv",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://nurtv.uz",
+   "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://mening.uz",
+   "http": 200,
+   "final": "https://mening.uz",
+   "m3u8": [],
+   "iframes": [],
+   "youtube": []
+  }
+ ],
+ "streams": [
+  {
+   "url": "https://vspnmy3kvpzu7q.data.mediastore.eu-central-1.amazonaws.com/live.m3u8",
+   "name": "https://uzreport.news/live",
+   "id": "",
+   "source": "site",
+   "ok": false,
+   "why": "URLError: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "url": "https://stream3.cinerama.uz/1010/video.m3u8",
+   "name": "https://futboltv.uz",
+   "id": "",
+   "source": "site",
+   "ok": true,
+   "why": "сегмент 65536 Б"
+  }
+ ]
+}
