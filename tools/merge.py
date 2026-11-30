@@ -8,6 +8,7 @@ out = sys.argv[1]
 files = sys.argv[2:]
 cyr_uk = re.compile(r"[іїєґІЇЄҐ]")
 cyr = re.compile(r"[А-Яа-яІіЇїЄєҐґ]")
+foreign = re.compile(r"[ąčęėįšųūžĀāēīņļķģłńśźż]", re.I)
 # Заглушки замість опису, які сайти віддають англійською.
 junk_desc = re.compile(r"^\s*(no description( available)?|n/?a|-)\s*$", re.I)
 channels = {}
@@ -31,7 +32,8 @@ def share(ps, rx):
 picked = {}
 dropped = []
 for cid, by_file in progs.items():
-    good = {f: ps for f, ps in by_file.items() if share(ps, cyr) >= 0.5}
+    # Литовські, латвійські, польські сайти дають кирилицю впереміш зі своїми жанрами.
+    good = {f: ps for f, ps in by_file.items() if share(ps, cyr) >= 0.5 and share(ps, foreign) < 0.2}
     if not good:
         dropped.append(cid)
         continue
