@@ -1,0 +1,11 @@
+channels: 87, entries: 97
+  epg.iptvx.one: 75
+  m.tv.sms.cz: 6
+  meo.pt: 4
+  tv.blue.ch: 3
+  dens.tv: 2
+  horizon.tv: 2
+  cgates.lt: 2
+  teleboy.ch: 1
+  programtv.onet.pl: 1
+  teliatv.ee: 1
