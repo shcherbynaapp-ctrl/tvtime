@@ -1,10 +1,13 @@
-channels with programmes: 95
-programmes: 3104
+channels with programmes: 99
+programmes: 5270
 1Plus1.ua@SD
 1Plus1Ukraina.ua@SD
 2Plus2.ua@SD
 366TV.ua
+4everCinema.ua@SD
+4everDrama.ua@SD
 4everMusic.ua@SD
+4everTheater.ua@SD
 6sotok.ua@SD
 ATR.ua@SD
 ApostropheTV.ua
@@ -29,15 +32,16 @@ Equalympic.ua@SD
 FREEDOM.ua@SD
 Fauna.ua@SD
 FilmUADrama.ua
-FilmUADrama.ua@SD
 Futbol1.ua@SD
 GalychynaTV.ua@SD
 HopeChannelUkraine.ua@SD
 ICTV.ua
 ICTV2.ua@SD
+InRatingTV.ua
 KaravanTV.ua
 Kino1.ua
 Kino2.ua
+Kinowood.ua@SD
 KusKus.ua@SD
 KvartalTV.ua@SD
 Kyiv.ua@SD
@@ -55,6 +59,7 @@ OTSE.ua@SD
 ObshchestvennoeNezavisimoeTelevidenie.ua
 OnePlanet.ua@SD
 PLUSPLUS.ua@SD
+PTV.ua@SD
 PershyiZahidnyi.ua@SD
 Pershyiavtomobilnyi.ua@SD
 PervyygorodskoyKrivoyRog.ua
@@ -72,7 +77,6 @@ Sonce.ua@SD
 Sport.ua
 Sport1Baltic.ua@SD
 Sport2Baltic.ua@SD
-StarCinema.ua@SD
 SuperPlus.ua@SD
 SuspilneDonbas.ua
 SuspilneKultura.ua
