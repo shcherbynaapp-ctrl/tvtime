@@ -1,14 +1,11 @@
-channels with programmes: 100
-programmes: 5323
+channels with programmes: 98
+programmes: 4712
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
 2Plus2.ua@SD
 366TV.ua
-4everCinema.ua@SD
-4everDrama.ua@SD
 4everMusic.ua@SD
-4everTheater.ua@SD
 6sotok.ua@SD
 ATR.ua@SD
 ApostropheTV.ua
@@ -42,6 +39,7 @@ InRatingTV.ua
 KaravanTV.ua
 Kino1.ua
 Kino2.ua
+Kinoliving.ua@SD
 Kinowood.ua@SD
 KusKus.ua@SD
 KvartalTV.ua@SD
