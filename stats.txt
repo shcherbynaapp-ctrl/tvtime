@@ -1,5 +1,5 @@
 channels with programmes: 98
-programmes: 4712
+programmes: 4251
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
