@@ -1,5 +1,5 @@
-channels with programmes: 98
-programmes: 4251
+channels with programmes: 97
+programmes: 4543
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
@@ -53,7 +53,6 @@ NASHEMusic.ua
 NTA.ua@SD
 NTN.ua@SD
 NikiJunior.ua@SD
-NikiKids.ua@SD
 OTSE.ua@SD
 ObshchestvennoeNezavisimoeTelevidenie.ua
 OnePlanet.ua@SD
