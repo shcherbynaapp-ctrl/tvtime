@@ -1,5 +1,5 @@
-channels with programmes: 97
-programmes: 4543
+channels with programmes: 100
+programmes: 4775
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
@@ -30,6 +30,7 @@ Equalympic.ua@SD
 FREEDOM.ua@SD
 Fauna.ua@SD
 FilmUADrama.ua
+FilmUADrama.ua@SD
 Futbol1.ua@SD
 GalychynaTV.ua@SD
 HopeChannelUkraine.ua@SD
@@ -53,6 +54,7 @@ NASHEMusic.ua
 NTA.ua@SD
 NTN.ua@SD
 NikiJunior.ua@SD
+NikiKids.ua@SD
 OTSE.ua@SD
 ObshchestvennoeNezavisimoeTelevidenie.ua
 OnePlanet.ua@SD
@@ -75,6 +77,7 @@ Sonce.ua@SD
 Sport.ua
 Sport1Baltic.ua@SD
 Sport2Baltic.ua@SD
+StarCinema.ua@SD
 SuperPlus.ua@SD
 SuspilneDonbas.ua
 SuspilneKultura.ua
