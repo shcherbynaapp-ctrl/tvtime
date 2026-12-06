@@ -1,5 +1,5 @@
-channels with programmes: 99
-programmes: 4575
+channels with programmes: 98
+programmes: 1831
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
@@ -9,7 +9,6 @@ programmes: 4575
 6sotok.ua@SD
 ATR.ua@SD
 ApostropheTV.ua
-ArmyTV.ua@SD
 Avers.ua@SD
 Black.ua
 Bolt.ua@SD
