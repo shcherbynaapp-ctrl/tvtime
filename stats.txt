@@ -1,5 +1,5 @@
-channels with programmes: 98
-programmes: 1831
+channels with programmes: 95
+programmes: 537
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
@@ -34,7 +34,6 @@ GalychynaTV.ua@SD
 HopeChannelUkraine.ua@SD
 ICTV.ua
 ICTV2.ua@SD
-InRatingTV.ua
 KaravanTV.ua
 Kino1.ua
 Kino2.ua
@@ -57,7 +56,6 @@ OTSE.ua@SD
 ObshchestvennoeNezavisimoeTelevidenie.ua
 OnePlanet.ua@SD
 PLUSPLUS.ua@SD
-PTV.ua@SD
 PershyiZahidnyi.ua@SD
 Pershyiavtomobilnyi.ua@SD
 PervyygorodskoyKrivoyRog.ua
@@ -83,7 +81,6 @@ SuspilneSport.ua
 Svarozhychy.ua@SD
 SvitPlus.ua
 Svitlo.ua@SD
-TUSO.ua@SD
 Televsesvit.ua@SD
 Ternopil1.ua@SD
 TravelGuideTV.ua
