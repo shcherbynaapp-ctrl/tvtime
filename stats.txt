@@ -1,5 +1,5 @@
-channels with programmes: 98
-programmes: 2893
+channels with programmes: 99
+programmes: 3015
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
@@ -76,6 +76,7 @@ Sonce.ua@SD
 Sport.ua
 Sport1Baltic.ua@SD
 Sport2Baltic.ua@SD
+StarCinema.ua@SD
 SuperPlus.ua@SD
 SuspilneDonbas.ua
 SuspilneKultura.ua
