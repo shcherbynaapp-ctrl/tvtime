@@ -1,5 +1,5 @@
-channels with programmes: 99
-programmes: 3037
+channels with programmes: 98
+programmes: 2883
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
@@ -30,7 +30,6 @@ Equalympic.ua@SD
 FREEDOM.ua@SD
 Fauna.ua@SD
 FilmUADrama.ua
-FilmUADrama.ua@SD
 Futbol1.ua@SD
 GalychynaTV.ua@SD
 HopeChannelUkraine.ua@SD
