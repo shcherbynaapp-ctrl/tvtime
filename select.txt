@@ -1,11 +1,11 @@
-channels: 141, entries: 207, matched by name: 433
-  epg.iptvx.one: 109
+channels: 121, entries: 181, matched by name: 401
+  epg.iptvx.one: 88
   epgshare01.online: 11
-  tv.mail.ru: 9
   teliatv.ee: 8
   tv.blue.ch: 6
   airtelxstream.in: 6
   dishtv.in: 6
+  tv.mail.ru: 5
   m.tv.sms.cz: 5
   teleboy.ch: 4
   meo.pt: 4
@@ -30,5 +30,4 @@ channels: 141, entries: 207, matched by name: 433
   mncvision.id: 1
   content.astro.com.my: 1
   tv24.co.uk: 1
-  magticom.ge: 1
   tvprofil.com: 1
