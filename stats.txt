@@ -1,11 +1,13 @@
-channels with programmes: 78
-programmes: 2358
+channels with programmes: 80
+programmes: 4135
 1Plus1.ua@SD
 1Plus1Marafon.ua@SD
 1Plus1Ukraina.ua@SD
 2Plus2.ua@SD
 366TV.ua
+4everCinema.ua@SD
 4everMusic.ua@SD
+4everTheater.ua@SD
 6sotok.ua@SD
 ATR.ua@SD
 ArmyTV.ua@SD
